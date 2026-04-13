@@ -1,0 +1,42 @@
+# CMake / build directories
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/Testing/
+
+# CMake generated files
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Makefile
+/compile_commands.json
+
+# Binaries / objects
+*.exe
+*.out
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Editor / OS files
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Project data
+/data/data.csv
+
+# Cache
+/.cache/
