@@ -2,9 +2,6 @@ template <typename T>
 DynamicArray<T>::DynamicArray() = default;
 
 template <typename T>
-DynamicArray<T>::~DynamicArray() = default;
-
-template <typename T>
 T& DynamicArray<T>::operator[](std::size_t i) {
     return _data[i];
 }
@@ -61,7 +58,7 @@ void DynamicArray<T>::resize(std::size_t new_capacity) {
     auto new_data = std::make_unique<T[]>(new_capacity);
 
     for (std::size_t i = 0; i < _size; ++i) {
-        new_data[i] = _data[i];
+        new_data[i] = std::move(_data[i]);
     }
 
     _data = std::move(new_data);
